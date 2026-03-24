@@ -1,0 +1,72 @@
+Privacy Policy
+
+Last updated: March 24, 2026
+
+This Privacy Policy describes how information is handled in the games, developed by Jerson Garciaguirre.
+
+1. Information We Collect
+
+The game collects limited information solely for the purpose of managing player scores and leaderboards. This information may include:
+
+A username chosen by the player within the game
+The score achieved by the player
+
+The game does not collect personal information such as real name, email address, phone number, contacts, photos, or precise location.
+
+2. How We Use the Information
+
+The collected information is used exclusively to:
+
+Store player high scores
+Display scores within the game (e.g., leaderboard or ranking)
+
+The data is not used for advertising, marketing, or sold to third parties.
+
+3. Online Storage and Data Transmission
+
+The game stores scores in an online database using
+Firebase, a service provided by
+Google.
+
+This means that:
+
+Data is transmitted over the internet
+Data is stored on secure servers managed by Google
+
+Firebase processes this data only to provide the infrastructure required for the game’s functionality.
+
+4. Third-Party Services
+
+The game uses third-party services for data storage, specifically:
+
+Firebase Realtime Database 
+
+These services may automatically collect technical information such as:
+
+IP address
+Device information
+
+You can review Google’s privacy policy here:
+https://policies.google.com/privacy
+
+5. Data Stored on the Device
+
+The game may also store limited data locally on the user’s device, such as temporary game settings or cached scores, to improve performance and user experience.
+
+6. Children’s Privacy
+
+The game is designed to be suitable for all ages. It does not knowingly collect personal information from children under the age of 13.
+
+7. Data Security
+
+Reasonable measures are taken to protect the transmitted and stored data using the security features provided by Firebase and Google’s cloud infrastructure.
+
+8. Changes to This Privacy Policy
+
+This Privacy Policy may be updated from time to time to reflect changes in the game, legal requirements, or the services used. Any updates will be posted on this page with a revised “Last updated” date.
+
+9. Contact
+
+If you have any questions about this Privacy Policy, you may contact the developer at:
+
+Email: jmgarciaguirre@gmail.com
